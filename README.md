@@ -100,9 +100,9 @@ Contributed fixes to [**oMLX**](https://github.com/jundot/omlx), improving memor
 ## Latest Notes
 
 <!-- BLOG-POST-LIST:START -->
+- [**Microsoft Copilot 與 Copilot Studio 的 Agent 帳號及開通指南**](https://jakeuj.com/microsoft-copilot-studio.html) — 2026-12-09
 - [**用 sshuttle 透過雙網卡 Linux：外網出口與公司內網分流**](https://jakeuj.com/sshuttle-bypass-restricted-network-via-linux-host.html) — 2026-11-13
 - [**塔防山賊模擬器存檔修改器：山寨帳房的用法與實作**](https://jakeuj.com/bandit-save-editor.html) — 2026-10-27
-- [**用 GitHub Actions 抓原價屋報價，做成可分享估價單的靜態網站**](https://jakeuj.com/coolpc-quote-share-github-pages.html) — 2026-10-27
 <!-- BLOG-POST-LIST:END -->
 
 [Read all notes](https://jakeuj.com/default.html) · [Subscribe via RSS](https://jakeuj.com/feed.xml)
